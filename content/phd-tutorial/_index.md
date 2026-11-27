@@ -10,7 +10,7 @@ headless: false
 
 __Finance PhD Research Tutorial__
 
-This page collects materials from a 13-week tutorial designed to help Finance PhD students generate research ideas, build efficient research workflows, write papers, present research, and navigate the publication process.
+This page collects materials from a 13-week tutorial designed to help Finance PhD students generate research ideas, build efficient research workflows, write papers, present research, and navigate the publication process
 
 __Syllabus__
 * Download the {{< staticref "media/phd-tutorial/Syllabus.pdf" "newtab" >}}course syllabus{{< /staticref >}}
