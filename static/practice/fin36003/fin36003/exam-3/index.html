@@ -3,17 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Exam 4 practice for FINN 36003: cumulative final review and Chapter 17 payout policy.">
-  <title>FINN 36003 · Exam 4 Practice</title>
+  <meta name="description" content="Exam 3 practice for FINN 36003: cost of capital, raising capital, capital structure, and mergers and acquisitions.">
+  <title>FINN 36003 · Exam 3 Practice</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../shared/styles.css">
   <link rel="stylesheet" href="../shared/coverage.css">
   <link rel="stylesheet" href="../shared/workouts.css">
-  <link rel="stylesheet" href="../exam-3/exam3.css">
-  <script defer src="question-bank.js"></script>
-  <script defer src="app.js"></script>
+  <link rel="stylesheet" href="exam3.css?v=review2">
+  <script defer src="question-bank.js?v=review2"></script>
+  <script defer src="question-bank-extension.js?v=review2"></script>
+  <script defer src="workout-bank.js?v=review2"></script>
+  <script defer src="app.js?v=simulation"></script>
 </head>
 <body>
   <header class="site-header">
@@ -31,14 +33,15 @@
   <main>
     <section id="practice-view" class="view active">
       <div class="intro">
-        <p id="edition-eyebrow" class="eyebrow">FINN 36003 · EXAM 4</p>
-        <h1>Final exam practice</h1>
-        <p id="edition-intro">Practice Chapters 1–11, 14–17, and 26. Choose topics below, try a multipart workout, or start a 120-minute mixed simulation.</p>
-        <p class="exam-switch"><a href="../exam-1/">Exam 1</a><span aria-hidden="true"> · </span><a href="../exam-2/">Exam 2</a><span aria-hidden="true"> · </span><a href="../exam-3/">Exam 3</a> · <strong>Exam 4</strong></p>
-        <p class="bank-detail">110 quick questions · 15 multipart workouts</p>
+        <p id="edition-eyebrow" class="eyebrow">FINN 36003 · EXAM 3</p>
+        <h1>Practice exams</h1>
+        <p id="edition-intro">Build a custom set, work through one multipart case, or try 75 minutes of mixed review practice across cost of capital, raising capital, capital structure, and M&amp;A. Each answer includes a worked explanation.</p>
+        <p class="exam-switch"><a href="../exam-1/">Exam 1</a><span aria-hidden="true"> · </span><a href="../exam-2/">Exam 2</a><span aria-hidden="true"> · </span><strong>Exam 3</strong></p>
+        <button type="button" class="primary" id="start-simulation">Simulate Exam 3</button>
+        <p>75 minutes · 10 multiple-choice questions · 4 multipart workouts</p>
+        <p class="bank-detail">80 quick questions · 32 multipart workouts · 8 workout families</p>
       </div>
 
-      <nav class="exam-switch" aria-label="Study materials"><a href="review.pdf">Final review with solutions (PDF)</a> · <a href="topics.pdf">Chapter topic slides (PDF)</a> · <a href="payout.pdf">Chapter 17 payout handout (PDF)</a></nav>
       <details class="coverage-panel">
         <summary><span><strong id="coverage-heading">Practice across the review topics</strong><small>See the key ideas and skills represented in the question bank.</small></span><span aria-hidden="true">+</span></summary>
         <div id="coverage-list" class="coverage-list"></div>
@@ -80,12 +83,12 @@
         </div>
       </div>
 
-      <p class="practice-note"><strong>Mixed simulation:</strong> 10 multiple-choice questions and 5 workouts. Practice points vary by case. The final has 105 points available and is graded out of 100.</p>
+      <p class="practice-note"><strong>Mixed simulation:</strong> 10 multiple-choice questions and four workouts sampled from the full review bank. Each set includes all four chapters in its multiple-choice section and at least three chapters in its workouts. Cases, combinations, answer choices, and workout order vary. Practice point totals depend on the selected cases. Numerical answers are checked automatically; interpretation uses self-review rubrics.</p>
 
       <div class="builder-footer">
         <p id="availability">0 questions available for this selection.</p>
         <div class="workout-picker"><label for="workout-family">Workout family</label><select id="workout-family"></select></div>
-        <div><button id="generate" class="primary">Generate practice set</button><button id="workout-preset" class="secondary">Practice one workout</button><button id="exam-preset" class="secondary">Start mixed simulation</button><button id="reset" class="secondary">Reset choices</button></div>
+        <div><button id="generate" class="primary">Generate practice set</button><button id="workout-preset" class="secondary">Practice one workout</button><button id="exam-preset" class="secondary">Simulate Exam 3</button><button id="reset" class="secondary">Reset choices</button></div>
       </div>
     </section>
 
@@ -104,11 +107,11 @@
     </section>
 
     <section id="formulas-view" class="view">
-      <div class="intro"><p id="formula-eyebrow" class="eyebrow">EXAM 4 REFERENCE</p><h1>Formula sheet</h1><p id="formula-intro">Study reference in the notation used in class, with a few calculation reminders. Use the official exam formula sheet to confirm what will be provided on the test.</p></div>
+      <div class="intro"><p id="formula-eyebrow" class="eyebrow">EXAM 3 REFERENCE</p><h1>Formula sheet</h1><p id="formula-intro">Study reference in the notation used in class, with a few calculation reminders. Use the official exam formula sheet to confirm what will be provided on the test.</p></div>
       <div id="formula-list" class="formula-list"></div>
     </section>
   </main>
 
-  <footer>FINN 36003 Corporate Finance · Exam 4 practice. Hypothetical cases and public-review topics; for repeated practice. Runs in your browser—no account, analytics, or answer submission to the instructor. Answers reset when you reload; only seen-question history is stored.</footer>
+  <footer>FINN 36003 Corporate Finance · Exam 3 practice. Hypothetical cases and public-review topics; for repeated practice. Runs in your browser—no account, analytics, or answer submission to the instructor. Answers reset when you reload; only seen-question history is stored.</footer>
 </body>
 </html>

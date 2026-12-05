@@ -128,7 +128,7 @@
     state.session=(preset?chooseBalancedMc():ordered(eligible(),$('#shuffle').checked).slice(0,state.count)).map(mixChoices);
     state.workouts=preset?chooseSimulationWorkouts():[];
     if (!state.session.length) return;
-    $('#session-title').textContent=preset?'Exam 3 mixed practice':'Custom practice set';
+    $('#session-title').textContent=preset?'Exam 3 simulation':'Custom practice set';
     $('#session-meta').textContent=preset?`${state.session.length} multiple choice × ${meta.mcPoints} points + ${state.workouts.length} mixed workouts · ${state.session.length*meta.mcPoints+state.workouts.reduce((sum,w)=>sum+points(w),0)} available practice points · ${meta.examMinutes} minutes`:
       `${state.session.length} questions · ${state.session.filter(q=>q.kind==='mc').length} multiple choice · ${state.session.filter(q=>q.kind==='quant').length} quantitative · 1 point each`;
     beginSession();
@@ -275,7 +275,7 @@
   $('#minus-count').onclick=()=>setCount(state.count-1); $('#plus-count').onclick=()=>setCount(state.count+1);
   $$('.quick-counts button').forEach(b=>b.onclick=()=>setCount(Number(b.dataset.count)));
   $('#timed').onchange=updateSummary;
-  $('#generate').onclick=()=>startSession(); $('#exam-preset').onclick=()=>startSession(true);
+  $('#generate').onclick=()=>startSession(); $('#start-simulation').onclick=$('#exam-preset').onclick=()=>startSession(true);
   $('#workout-preset').onclick=startWorkout; $('#submit-session').onclick=gradeSession;
   $('#leave-session').onclick=()=>{ clearInterval(state.timer); showView('practice'); };
   $('#reset').onclick=reset;
