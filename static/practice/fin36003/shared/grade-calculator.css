@@ -1,0 +1,16 @@
+.grade-calculator { margin-top: 30px; border: 1px solid var(--line); border-radius: 14px; background: white; }
+.grade-calculator summary { cursor: pointer; padding: 16px 22px; color: var(--red); font-weight: 700; }
+.grade-panel { padding: 0 22px 22px; }
+.grade-panel p { margin: 0 0 20px; max-width: 70ch; }
+.grade-panel fieldset { min-width: 0; margin: 18px 0; padding: 0; border: 0; }
+.grade-panel legend { padding: 0; margin-bottom: 7px; font-weight: 700; }
+.grade-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(132px, 100%), 1fr)); gap: 12px; }
+.grade-fields label { display: flex; flex-wrap: wrap; align-content: end; gap: 0 4px; font-size: 16px; }
+.grade-fields label span { color: #635b54; }
+.grade-fields input { width: 100%; margin-top: 3px; padding: 8px; border: 1px solid #998e83; border-radius: 6px; font: inherit; }
+.grade-calculator :focus-visible { outline: 2px solid var(--red); outline-offset: 2px; }
+.grade-result { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px; padding: 16px; background: var(--cream); border-left: 3px solid var(--red); }
+.grade-result output { font: 600 26px var(--mono); }
+.grade-result small { flex-basis: 100%; }
+.grade-result small:empty { display: none; }
+.grade-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(255px, 100%), 1fr)); gap: 12px; }
