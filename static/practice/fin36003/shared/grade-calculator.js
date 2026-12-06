@@ -14,7 +14,7 @@
     projected.value = '—';
     const invalid = currentInputs.find(input => input.validity.badInput || (!input.validity.valid && !input.validity.valueMissing));
     if (invalid) {
-      message.textContent = 'Check ' + invalid.labels[0].textContent.trim() + '. Enter a score from 0 to ' + invalid.max + '.';
+      message.textContent = 'Check ' + invalid.labels[0].textContent.trim() + '. Enter zero or a positive score.';
       return;
     }
     if (currentInputs.some(input => input.validity.valueMissing)) {
@@ -24,10 +24,10 @@
 
     // Match the workbook: a later assignment wins an exact percentage tie.
     const counted = homework.slice().reverse()
-      .sort((a, b) => b.valueAsNumber / b.max - a.valueAsNumber / a.max)
+      .sort((a, b) => b.valueAsNumber / b.dataset.possible - a.valueAsNumber / a.dataset.possible)
       .slice(0, 5);
     const earned = counted.reduce((sum, input) => sum + input.valueAsNumber, 0);
-    const possible = counted.reduce((sum, input) => sum + Number(input.max), 0);
+    const possible = counted.reduce((sum, input) => sum + Number(input.dataset.possible), 0);
     const [first, second] = exams.map(input => input.valueAsNumber).sort((a, b) => b - a);
     const examMean = (first + second) / 2;
     const coursework = 10 * earned / possible
@@ -35,7 +35,7 @@
       + 0.05 * document.getElementById('participation').valueAsNumber;
     result.value = (coursework + 0.75 * examMean).toFixed(2) + '%';
     if (!final.validity.valid) {
-      message.textContent = 'Enter a final exam score from 0 to 100.';
+      message.textContent = 'Enter a final exam score of zero or higher.';
       return;
     }
     if (final.value === '') {

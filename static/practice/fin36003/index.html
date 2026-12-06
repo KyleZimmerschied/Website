@@ -28,55 +28,55 @@
     <details class="grade-calculator" id="grade-calculator">
       <summary>Course grade calculator</summary>
       <div class="grade-panel">
-      <p>Enter all your gradebook scores, using 0 for a recorded zero. The final exam is required and counts for 30% of your course grade. Enter an estimated exam score to see your projected final course grade alongside your current grade.</p>
+      <p>Enter all your gradebook scores, including any extra credit. Use 0 for a recorded zero. The final exam is required and counts for 30% of your course grade. Enter an estimated exam score to see your projected final course grade alongside your current grade.</p>
       <fieldset><legend>Homework</legend>
         <div class="grade-fields">
           <label>HW1 <span>(out of 16)</span>
-            <input id="hw-1" type="number" inputmode="decimal" min="0" max="16" step="any" required>
+            <input id="hw-1" type="number" inputmode="decimal" min="0" data-possible="16" step="any" required>
           </label>
           <label>HW2 <span>(out of 11)</span>
-            <input id="hw-2" type="number" inputmode="decimal" min="0" max="11" step="any" required>
+            <input id="hw-2" type="number" inputmode="decimal" min="0" data-possible="11" step="any" required>
           </label>
           <label>HW3 <span>(out of 15)</span>
-            <input id="hw-3" type="number" inputmode="decimal" min="0" max="15" step="any" required>
+            <input id="hw-3" type="number" inputmode="decimal" min="0" data-possible="15" step="any" required>
           </label>
           <label>HW4 <span>(out of 15)</span>
-            <input id="hw-4" type="number" inputmode="decimal" min="0" max="15" step="any" required>
+            <input id="hw-4" type="number" inputmode="decimal" min="0" data-possible="15" step="any" required>
           </label>
           <label>HW5 <span>(out of 9)</span>
-            <input id="hw-5" type="number" inputmode="decimal" min="0" max="9" step="any" required>
+            <input id="hw-5" type="number" inputmode="decimal" min="0" data-possible="9" step="any" required>
           </label>
           <label>HW6 <span>(out of 10)</span>
-            <input id="hw-6" type="number" inputmode="decimal" min="0" max="10" step="any" required>
+            <input id="hw-6" type="number" inputmode="decimal" min="0" data-possible="10" step="any" required>
           </label>
           <label>HW7 <span>(out of 9)</span>
-            <input id="hw-7" type="number" inputmode="decimal" min="0" max="9" step="any" required>
+            <input id="hw-7" type="number" inputmode="decimal" min="0" data-possible="9" step="any" required>
           </label>
         </div>
       </fieldset>
       <fieldset><legend>Attendance and participation</legend>
         <div class="grade-fields">
           <label>Attendance <span>(out of 100)</span>
-            <input id="attendance" type="number" inputmode="decimal" min="0" max="100" step="any" required>
+            <input id="attendance" type="number" inputmode="decimal" min="0" step="any" required>
           </label>
           <label>Participation <span>(out of 100)</span>
-            <input id="participation" type="number" inputmode="decimal" min="0" max="100" step="any" required>
+            <input id="participation" type="number" inputmode="decimal" min="0" step="any" required>
           </label>
         </div>
       </fieldset>
       <fieldset><legend>Exams</legend>
         <div class="grade-fields">
           <label>Exam 1 <span>(out of 100)</span>
-            <input id="exam-1" type="number" inputmode="decimal" min="0" max="100" step="any" required>
+            <input id="exam-1" type="number" inputmode="decimal" min="0" step="any" required>
           </label>
           <label>Exam 2 <span>(out of 100)</span>
-            <input id="exam-2" type="number" inputmode="decimal" min="0" max="100" step="any" required>
+            <input id="exam-2" type="number" inputmode="decimal" min="0" step="any" required>
           </label>
           <label>Exam 3 <span>(out of 100)</span>
-            <input id="exam-3" type="number" inputmode="decimal" min="0" max="100" step="any" required>
+            <input id="exam-3" type="number" inputmode="decimal" min="0" step="any" required>
           </label>
           <label>Estimated final exam score <span>(out of 100)</span>
-            <input id="final-score" type="number" inputmode="decimal" min="0" max="100" step="any">
+            <input id="final-score" type="number" inputmode="decimal" min="0" step="any">
           </label>
         </div>
       </fieldset>
